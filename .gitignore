@@ -49,3 +49,10 @@ vite.svg
 # Lock files (optional)
 # package-lock.json
 # yarn.lock
+
+.DS_Store
+node_modules/
+build/
+dist/
+.env
+.vscode/
